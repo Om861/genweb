@@ -103,21 +103,6 @@ Designed with scalability, responsiveness, and clean UI/UX principles.
 
 
 
----
-
-# 🌐 Live Links
-
-<div align="center">
-
-| 🚀 Platform | 🔗 Link |
-|---|---|
-| Frontend | https://two-websitebuilder-frontend.onrender.com |
-| Backend API | https://two-websitebuilder-backend-gmcb.onrender.com |
-
-</div>
-
----
-
 # 🛠️ Tech Stack
 
 <div align="center">
@@ -133,17 +118,6 @@ Designed with scalability, responsiveness, and clean UI/UX principles.
 ---
 
 # ⚙️ Installation
-
-## 📥 Clone Repository
-
-```bash
-git clone https://github.com/afayushtiwari/2.websiteBuilder.git
-```
-
----
-
-# 📦 Install Dependencies
-
 ## Frontend
 
 ```bash
@@ -254,26 +228,6 @@ Render Web Service
 
 ---
 
-# 👨‍💻 Author
-
-<div align="center">
-
-## Ayush Tiwari
-
-<p>
-<a href="https://github.com/afayushtiwari">
-<img src="https://img.shields.io/badge/GitHub-afayushtiwari-black?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://linkedin.com/in/ayushtiwari21">
-<img src="https://img.shields.io/badge/LinkedIn-Ayush_Tiwari-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-</p>
-
-</div>
-
----
-
 # ⭐ Support
 
 If you found this project useful:
@@ -286,6 +240,6 @@ If you found this project useful:
 
 <div align="center">
 
-# ❤️ Made with Passion by Ayush Tiwari
+# ❤️ Made with Passion by Mohit Patil
 
 </div>
