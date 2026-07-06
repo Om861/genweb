@@ -11,7 +11,7 @@ import billingRouter from "./routes/billing.routes.js"
 import { stripeWebhook } from "./controllers/stripeWebhook.controller.js"
 
 const app=express()
-
+app.set("trust proxy", 1);
 app.post("/api/stripe/webhook",express.raw({type:"application/json"}),stripeWebhook)
 const port=process.env.PORT || 5000
 app.use(express.json())
