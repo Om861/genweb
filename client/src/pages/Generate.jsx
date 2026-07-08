@@ -23,7 +23,9 @@ function Generate() {
     const handleGenerateWebsite = async () => {
         setLoading(true)
         try {
-            const result = await axios.post(`${serverUrl}/api/website/generate`, { prompt }, { withCredentials: true })
+            const result = await axios.post(`${serverUrl}/api/website/generate`, { prompt }, { headers: {
+            Authorization: `Bearer ${localStorage.getItem("token")}`
+        } })
             console.log(result)
             setProgress(100)
             setLoading(false)
