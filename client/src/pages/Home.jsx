@@ -24,7 +24,9 @@ function Home() {
     const handleLogOut = async () => {
         console.log("logout click")
         try {
-            await axios.get(`${serverUrl}/api/auth/logout`, { withCredentials: true })
+            await axios.get(`${serverUrl}/api/auth/logout`, { headers: {
+            Authorization: `Bearer ${localStorage.getItem("token")}`
+        } })
             dispatch(setUserData(null))
             setOpenProfile(false)
         } catch (error) {
@@ -38,7 +40,9 @@ function Home() {
 
             try {
 
-                const result = await axios.get(`${serverUrl}/api/website/get-all`, { withCredentials: true })
+                const result = await axios.get(`${serverUrl}/api/website/get-all`, { headers: {
+            Authorization: `Bearer ${localStorage.getItem("token")}`
+        } })
                 setWebsites(result.data || [])
 
             } catch (error) {
