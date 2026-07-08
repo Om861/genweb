@@ -66,7 +66,9 @@ if(planKey=="free"){
 }
 setLoading(planKey)
 try {
-    const result=await axios.post(`${serverUrl}/api/billing`,{planType:planKey},{withCredentials:true})
+    const result=await axios.post(`${serverUrl}/api/billing`,{planType:planKey},{headers: {
+            Authorization: `Bearer ${localStorage.getItem("token")}`
+        }})
     window.location.href=result.data.sessionUrl //to show stripe page through sessionurl
 } catch (error) {
     console.log(error)
