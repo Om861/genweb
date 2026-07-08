@@ -8,20 +8,24 @@ import { useDispatch } from 'react-redux'
 import { setUserData } from '../redux/userSlice'
 function LoginModal({ open, onClose }) {
 const dispatch=useDispatch()
-    const handleGoogleAuth=async ()=>{
-        try {
-            const result=await signInWithPopup(auth,provider)
-            const {data}=await axios.post(`${serverUrl}/api/auth/google`,{
-                name:result.user.displayName,
-                email:result.user.email,
-                avatar:result.user.photoURL
-            },{withCredentials:true})
-            dispatch(setUserData(data))
-            onClose()
-        } catch (error) {
-            console.log(error)
-        }
+    const handleGoogleAuth = async () => {
+    try {
+        const result = await signInWithPopup(auth, provider);
+        const { data } = await axios.post(
+            `${serverUrl}/api/auth/google`,
+            {
+                name: result.user.displayName,
+                email: result.user.email,
+                avatar: result.user.photoURL
+            }
+        );
+        localStorage.setItem("token", data.token);
+        dispatch(setUserData(data.user));
+        onClose();
+    } catch (error) {
+        console.log(error);
     }
+}
     return (
         <AnimatePresence>
             {open &&
